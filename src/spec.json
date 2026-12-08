@@ -1,0 +1,291 @@
+{
+  "title": "Catalogo dei corsi di formazione interna",
+  "description": "Consulta i corsi disponibili, verifica date e posti e gestisci le iscrizioni del personale.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "catalogo-corsi",
+      "title": "Catalogo corsi",
+      "description": "Corsi di formazione organizzati per categoria, con docente, date e disponibilità.",
+      "metrics": [
+        {
+          "label": "Corsi attivi",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "47"
+        },
+        {
+          "label": "In partenza",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili",
+        "Sede"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Verri",
+          "18/06/2026",
+          "8",
+          "Sala Nube"
+        ],
+        [
+          "Gestione delle priorità",
+          "Organizzazione",
+          "Vela Neri",
+          "19/06/2026",
+          "5",
+          "Aula Lume"
+        ],
+        [
+          "Dati per le decisioni",
+          "Competenze digitali",
+          "Nubi Riva",
+          "22/06/2026",
+          "7",
+          "Sala Nube"
+        ],
+        [
+          "Accoglienza accessibile",
+          "Servizi al pubblico",
+          "Lumo Savi",
+          "24/06/2026",
+          "4",
+          "Aula Brina"
+        ],
+        [
+          "Archivi digitali",
+          "Competenze digitali",
+          "Vela Rosi",
+          "26/06/2026",
+          "6",
+          "Sala Lume"
+        ],
+        [
+          "Riunioni efficaci",
+          "Organizzazione",
+          "Nubi Valli",
+          "29/06/2026",
+          "9",
+          "Aula Brina"
+        ],
+        [
+          "Comunicare in modo inclusivo",
+          "Comunicazione",
+          "Lumo Neri",
+          "01/07/2026",
+          "3",
+          "Sala Nube"
+        ],
+        [
+          "Progettare servizi semplici",
+          "Servizi al pubblico",
+          "Vela Riva",
+          "03/07/2026",
+          "5",
+          "Aula Lume"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili",
+        "Sede"
+      ]
+    },
+    {
+      "id": "dettaglio-corsi",
+      "title": "Dettaglio corsi",
+      "description": "Consulta programma, durata e modalità dei corsi pubblicati nel catalogo.",
+      "metrics": [
+        {
+          "label": "In presenza",
+          "value": "5"
+        },
+        {
+          "label": "Da remoto",
+          "value": "3"
+        },
+        {
+          "label": "Durata media",
+          "value": "4 ore"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Modalità",
+        "Durata",
+        "Programma",
+        "Livello"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "In presenza",
+          "3 ore",
+          "Testi brevi e comprensibili",
+          "Base"
+        ],
+        [
+          "Gestione delle priorità",
+          "Da remoto",
+          "4 ore",
+          "Pianificazione e carichi di lavoro",
+          "Intermedio"
+        ],
+        [
+          "Dati per le decisioni",
+          "In presenza",
+          "6 ore",
+          "Lettura di indicatori e scenari",
+          "Intermedio"
+        ],
+        [
+          "Accoglienza accessibile",
+          "In presenza",
+          "3 ore",
+          "Orientamento e linguaggio semplice",
+          "Base"
+        ],
+        [
+          "Archivi digitali",
+          "Da remoto",
+          "4 ore",
+          "Classificazione e ricerca documentale",
+          "Intermedio"
+        ],
+        [
+          "Riunioni efficaci",
+          "In presenza",
+          "3 ore",
+          "Ruoli, tempi e decisioni",
+          "Base"
+        ],
+        [
+          "Comunicare in modo inclusivo",
+          "Da remoto",
+          "4 ore",
+          "Scelte linguistiche e accessibilità",
+          "Base"
+        ],
+        [
+          "Progettare servizi semplici",
+          "In presenza",
+          "5 ore",
+          "Mappatura e revisione dei percorsi",
+          "Avanzato"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Modalità",
+        "Durata",
+        "Programma",
+        "Livello"
+      ]
+    },
+    {
+      "id": "iscrizioni-corsi",
+      "title": "Iscrizioni ai corsi",
+      "description": "Verifica le iscrizioni ricevute e i posti assegnati per ciascun corso.",
+      "metrics": [
+        {
+          "label": "Iscrizioni ricevute",
+          "value": "18"
+        },
+        {
+          "label": "Confermate",
+          "value": "14"
+        },
+        {
+          "label": "In attesa",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Unità",
+        "Data iscrizione",
+        "Stato",
+        "Posto assegnato"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Unità Lume",
+          "02/06/2026",
+          "Confermata",
+          "Sì"
+        ],
+        [
+          "Gestione delle priorità",
+          "Unità Brina",
+          "03/06/2026",
+          "Confermata",
+          "Sì"
+        ],
+        [
+          "Dati per le decisioni",
+          "Unità Nube",
+          "04/06/2026",
+          "In attesa",
+          "No"
+        ],
+        [
+          "Accoglienza accessibile",
+          "Unità Riva",
+          "05/06/2026",
+          "Confermata",
+          "Sì"
+        ],
+        [
+          "Archivi digitali",
+          "Unità Vela",
+          "05/06/2026",
+          "Confermata",
+          "Sì"
+        ],
+        [
+          "Riunioni efficaci",
+          "Unità Lume",
+          "06/06/2026",
+          "In attesa",
+          "No"
+        ],
+        [
+          "Comunicare in modo inclusivo",
+          "Unità Brina",
+          "07/06/2026",
+          "Confermata",
+          "Sì"
+        ],
+        [
+          "Progettare servizi semplici",
+          "Unità Nube",
+          "08/06/2026",
+          "In attesa",
+          "No"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Unità",
+        "Data iscrizione",
+        "Stato",
+        "Posto assegnato"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
